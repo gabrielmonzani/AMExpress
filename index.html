@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AMexpress | Montagem de móveis, móveis planejados e entregas de moto</title>
+<meta name="description" content="AMexpress, de Allison Manini: montagem de móveis, móveis planejados e entregas de moto na Grande Campinas, Grande São Paulo, Alto Tietê e Vale do Paraíba.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d78c"/><stop offset=".5" stop-color="#d8b350"/><stop offset="1" stop-color="#b58a26"/></linearGradient>
+<symbol id="mark" viewBox="0 0 56 52"><path fill-rule="evenodd" fill="url(#g)" d="M28 4 43 44h-8l-2.8-8H23.8L21 44h-8Zm0 15.5L25.6 29h4.8Z"/><ellipse cx="28" cy="32" rx="25" ry="8" transform="rotate(-18 28 32)" fill="none" stroke="url(#g)" stroke-width="3.2"/><path fill="url(#g)" d="m8 12 1.6 3.4L13 17l-3.4 1.6L8 22l-1.6-3.4L3 17l3.4-1.6Z"/></symbol></defs></svg>
+
+<div id="load" aria-hidden="true"><svg><use href="#mark"/></svg><div id="bar"><i id="barfill"></i></div></div>
+
+<header>
+  <a class="logo" href="#" aria-label="AMexpress"><svg viewBox="0 0 56 52"><use href="#mark"/></svg><span class="gold"><b>AM</b><em>express</em></span></a>
+  <nav>
+    <button data-open="sobre">Sobre</button>
+    <button data-open="contato">Contato</button>
+    <a class="hi" href="https://amexpress.maismei.link/agendamento">Agendar</a>
+  </nav>
+</header>
+
+<div id="info">
+  <div id="titles" aria-live="polite"></div>
+  <div id="count"><span class="who">Allison Manini</span><b id="cur">01</b><span id="tot">/ 09</span><ol id="dots"></ol></div>
+</div>
+
+<main id="stage" aria-label="Trabalhos da AMexpress"><div id="rig"></div></main>
+
+<div id="ui">
+  <div id="txt"><p id="cap"></p><p id="desc"></p></div>
+  <a class="cta" id="cta" href="#" target="_blank" rel="noopener noreferrer">Pedir orçamento</a>
+  <div class="hint">Arraste, role ou use as setas.<br>Clique na foto para ampliar.</div>
+  <div class="view"><button data-open="grid-ov" aria-pressed="false">Grade</button><button data-open="list-ov" aria-pressed="false">Lista</button></div>
+</div>
+
+<section class="ov" id="sobre" aria-label="Sobre"><div class="panel">
+  <h2 class="gold">Sobre</h2>
+  <p>A AMexpress é de Allison Manini. Trabalhamos com montagem de móveis, móveis planejados e entregas de moto, sempre com cuidado e capricho.</p>
+  <h3>Onde atendemos</h3>
+  <ul><li>Grande Campinas</li><li>Grande São Paulo</li><li>Alto Tietê</li><li>Vale do Paraíba</li></ul>
+  <h3>Formas de pagamento</h3>
+  <ul><li>Pix</li><li>Dinheiro</li><li>Cartão de crédito</li><li>Cartão de débito</li></ul>
+</div></section>
+<section class="ov" id="contato" aria-label="Contato"><div class="panel">
+  <h2 class="gold">Contato</h2>
+  <p>Fale direto com a AMexpress, tire suas dúvidas e combine o serviço.</p>
+  <div class="btns">
+    <a href="https://wa.me/5519988630422">WhatsApp (19) 98863-0422</a>
+    <a href="https://amexpress.maismei.link/agendamento">Agendar horário</a>
+    <a href="https://instagram.com/a_manini">Instagram</a>
+    <a href="https://facebook.com/allisonalexandre">Facebook</a>
+    <a href="tel:+5519988630422">Ligar</a>
+  </div>
+</div></section>
+<section class="ov" id="grid-ov" aria-label="Grade"><div id="grid"></div></section>
+<section class="ov" id="list-ov" aria-label="Lista"><ul id="list"></ul></section>
+<button class="close" id="close">Fechar</button>
+<div id="lb" role="dialog" aria-label="Foto ampliada"><div id="lbimg"><img alt=""></div>
+  <div id="lbbar"><button class="lbb" id="lbp" aria-label="Foto anterior">&#8249;</button><p><b id="lbc"></b><span id="lbn"></span></p><button class="lbb" id="lbq" aria-label="Próxima foto">&#8250;</button></div></div>
+<div id="toast" role="alert" hidden>
+  <p>Este visualizador bloqueou o link. Copie o endereço abaixo ou ligue direto.</p>
+  <input id="turl" readonly aria-label="Endereço do link">
+  <div class="tb"><button id="tcopy">Copiar link</button><a id="tcall" href="tel:+5519988630422">Ligar</a><button id="tclose">Fechar</button></div>
+</div>
+<img id="peek" alt="">
+<script src="script.js"></script>
+</body>
+</html>
